@@ -146,7 +146,6 @@ ASK2025_Visual-Localization/
 │   └── VL_System.py
 ├── Image_Data/
 ├── Reference/
-│   └── reference
 └── README.md
 ```
 
